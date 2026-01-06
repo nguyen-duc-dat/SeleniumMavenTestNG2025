@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="Suite Run By Package" verbose="1">
+    <test name="FirstTest">
+       <packages>
+           <package name="com.anhtester.package_demo.package1"></package>
+           <package name="com.anhtester.package_demo.package2"></package>
+       </packages>
+    </test>
+</suite>

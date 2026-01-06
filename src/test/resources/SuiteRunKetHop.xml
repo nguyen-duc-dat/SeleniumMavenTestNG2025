@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="Suite Run Ket Hop" verbose="1">
+    <test name="Run ket hop">
+
+        <packages>
+            <package name="com.anhtester.package_demo.package1"></package>
+        </packages>
+        <classes>
+            <class name="com.anhtester.package_demo.package1.TestPackage1B">
+                <methods>
+                    <include name="testLoginCRM()"></include>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

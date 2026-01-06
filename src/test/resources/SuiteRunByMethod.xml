@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd" >
+
+<suite name="Suite Regression" verbose="1">
+    <test name="FirstTest">
+        <classes>
+
+            <class name="com.anhtester.Bai9_TestNGFramework.DemoTestNG_02">
+
+                <methods>
+                    <!--chạy bỏ 1 method-->
+<!--                    <exclude name="testEditCustumer()"></exclude>-->
+<!--                    chỉ chạy 1 method-->
+                    <include name="testEditCustumer()"></include>
+                </methods>
+            </class>
+
+        </classes>
+    </test>
+</suite>

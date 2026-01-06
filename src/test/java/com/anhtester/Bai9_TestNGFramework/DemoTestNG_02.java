@@ -13,4 +13,9 @@ public class DemoTestNG_02 {
     public void testCreateCustumer() {
         System.out.println("test add new Custumer CRM");
     }
+    @Test
+    public void testEditCustumer() {
+        System.out.println("test edit Custumer CRM");
+    }
+
 }
